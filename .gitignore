@@ -1,2 +1,2 @@
-node_modules/       # regenerate with npm install
-.env*               # secrets (API keys, PORT)
+node_modules/      
+.env
